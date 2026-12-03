@@ -1,0 +1,56 @@
+name: Bug report
+description: Something doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or French. For a security problem, email mathis@2k1.studio instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, and what went wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+  - type: input
+    id: version
+    attributes:
+      label: Highfloor version
+      description: Highfloor › About Highfloor
+      placeholder: "0.2.0 (344)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "macOS 15.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Agent engines involved
+      multiple: true
+      options:
+        - Claude Code
+        - Codex
+        - Antigravity
+        - Mistral Vibe
+        - Grok
+        - OpenCode
+        - None / not related
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs
+      description: Optional. Remove anything private first.
