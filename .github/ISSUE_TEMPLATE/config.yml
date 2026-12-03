@@ -3,6 +3,3 @@ contact_links:
   - name: Security issue
     url: https://github.com/highfloor-app/highfloor/blob/main/SECURITY.md
     about: Report it privately, not here.
-  - name: Website
-    url: https://highfloor.app/en
-    about: highfloor.app
