@@ -26,7 +26,7 @@ body:
     attributes:
       label: Highfloor version
       description: Highfloor › About Highfloor
-      placeholder: "0.2.0 (344)"
+      placeholder: "0.1.812"
     validations:
       required: true
   - type: input
