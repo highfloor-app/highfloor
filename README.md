@@ -136,6 +136,10 @@ A Mac with Apple silicon and macOS 13 or later. Highfloor updates itself. Window
 
 [Open an issue](https://github.com/highfloor-app/highfloor/issues/new/choose), in English or French, or use Help › Send Feedback… in the app.
 
+## Quota running out fast?
+
+Use Help › Export Usage… in the app. It saves a file in your Downloads folder with the cost of each agent turn: tokens, cache, model, why the agent was woken up. Names of agents, teams, tickets and your computer are replaced. [Open an issue](https://github.com/highfloor-app/highfloor/issues/new/choose) with the file attached and we'll look for the cause.
+
 ## License
 
 Free to use, including for work. The source code isn't public. See [LICENSE](LICENSE).

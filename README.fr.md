@@ -136,6 +136,10 @@ Un Mac avec une puce Apple et macOS 13 ou plus récent. Highfloor se met à jour
 
 [Ouvre une issue](https://github.com/highfloor-app/highfloor/issues/new/choose), en français ou en anglais, ou passe par Aide › Envoyer un commentaire… dans l'app.
 
+## Ton quota fond trop vite ?
+
+Dans l'app, passe par Aide › Exporter la consommation… Un fichier est enregistré dans tes Téléchargements avec le coût de chaque tour d'agent : tokens, cache, modèle, ce qui a réveillé l'agent. Les noms des agents, des équipes, des tickets et de ton ordinateur sont remplacés. [Ouvre une issue](https://github.com/highfloor-app/highfloor/issues/new/choose) avec le fichier en pièce jointe, on cherchera la cause.
+
 ## Licence
 
 Gratuite, y compris pour le travail. Le code source n'est pas public. Voir [LICENSE](LICENSE).
